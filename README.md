@@ -43,11 +43,11 @@ This project was built with:
 ## Live Demo
 
 A live web version of the application is available at:
-[https://YOUR_USERNAME.github.io/sight_word_flashcards/](https://YOUR_USERNAME.github.io/sight_word_flashcards/)
+[https://thegreyarea42.github.io/sight_word_flashcards/](https://thegreyarea42.github.io/sight_word_flashcards/)
 
 ## Download APK
 
-You can download the latest Android APK from the [Releases](https://github.com/YOUR_USERNAME/sight_word_flashcards/releases) page or from the GitHub Actions artifacts.
+You can download the latest Android APK from the [Releases](https://github.com/thegreyarea42/sight_word_flashcards/releases) page or from the GitHub Actions artifacts.
 
 ## Deployment
 
